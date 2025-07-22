@@ -65,7 +65,7 @@
     "from-cwd": "^1.0.1",
     "glob": "^7.1.6",
     "istanbul-badges-readme": "^1.0.5",
-    "jest": "^25.5.3",
+    "jest": "^30.0.5",
     "jquery": "^3.5.1",
     "prettier": "^2.0.5",
     "rollup": "^2.36.1",
